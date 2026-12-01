@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartRead</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🧠 SmartRead</h1>
+    <p>Make the web easier to read</p>
+  </header>
+
+  <section class="setting">
+    <div class="setting-header">
+      <label for="enabled">SmartRead</label>
+      <input type="checkbox" id="enabled">
+    </div>
+  </section>
+
+  <section>
+  <h2>Presets</h2>
+
+  <label for="preset">Reading preset</label>
+
+  <select id="preset">
+    <option value="">Choose a preset</option>
+    <option value="default">Default</option>
+    <option value="dyslexia">Dyslexia Friendly</option>
+    <option value="readability">High Readability</option>
+  </select>
+
+  <p class="preset-help">
+    Quickly apply a reading setup. You can still adjust individual settings afterwards.
+  </p>
+</section>
+
+  <section>
+    <h2>Typography</h2>
+
+    <label for="font">Font</label>
+    <select id="font">
+      <option value="opendyslexic">OpenDyslexic</option>
+      <option value="lexend">Lexend</option>
+      <option value="default">Default</option>
+    </select>
+
+    <label for="fontSize">
+      Font size
+      <span id="fontSizeValue"></span>
+    </label>
+    <input
+      type="range"
+      id="fontSize"
+      min="12"
+      max="30"
+      step="1"
+    >
+
+    <label for="letterSpacing">
+      Letter spacing
+      <span id="letterSpacingValue"></span>
+    </label>
+    <input
+      type="range"
+      id="letterSpacing"
+      min="0"
+      max="4"
+      step="0.1"
+    >
+
+    <label for="wordSpacing">
+      Word spacing
+      <span id="wordSpacingValue"></span>
+    </label>
+    <input
+      type="range"
+      id="wordSpacing"
+      min="0"
+      max="8"
+      step="0.5"
+    >
+
+    <label for="lineHeight">
+      Line spacing
+      <span id="lineHeightValue"></span>
+    </label>
+    <input
+      type="range"
+      id="lineHeight"
+      min="1"
+      max="2.5"
+      step="0.1"
+    >
+  </section>
+<section>
+  <h2>Appearance</h2>
+
+  <label for="theme">Colour theme</label>
+
+  <select id="theme">
+    <option value="default">Default</option>
+    <option value="cream">Cream</option>
+    <option value="yellow">Soft Yellow</option>
+    <option value="blue">Soft Blue</option>
+    <option value="green">Soft Green</option>
+    <option value="dark">Dark</option>
+  </select>
+
+  <label for="tintIntensity">
+    Tint intensity
+    <span id="tintIntensityValue"></span>
+  </label>
+
+  <input
+    type="range"
+    id="tintIntensity"
+    min="0"
+    max="70"
+    step="5"
+  >
+
+  <div class="setting-header contrast-setting">
+    <label for="highContrast">High contrast</label>
+    <input type="checkbox" id="highContrast">
+  </div>
+</section>
+<section>
+  <h2>Reading Assistance</h2>
+
+  <div class="toggle-row">
+    <label for="focusMode">Focus mode</label>
+    <input type="checkbox" id="focusMode">
+  </div>
+
+  <div class="toggle-row">
+    <label for="readingRuler">Reading ruler</label>
+    <input type="checkbox" id="readingRuler">
+  </div>
+
+  <div class="toggle-row">
+    <label for="bionicReading">Bionic reading</label>
+    <input type="checkbox" id="bionicReading">
+  </div>
+
+  <div class="toggle-row">
+    <label for="difficultWords">Difficult-word definitions</label>
+    <input type="checkbox" id="difficultWords">
+  </div>
+</section>
+
+<section>
+  <h2>Text-to-Speech</h2>
+
+  <div class="tts-buttons">
+    <button id="ttsReadPage">▶ Read Page</button>
+    <button id="ttsReadSelection">🔊 Read Selection</button>
+    <button id="ttsPause">⏸ Pause</button>
+    <button id="ttsResume">▶ Resume</button>
+    <button id="ttsStop">⏹ Stop</button>
+  </div>
+
+  <label for="speechRate">
+    Speech speed
+    <span id="speechRateValue"></span>
+  </label>
+
+  <input
+    type="range"
+    id="speechRate"
+    min="0.5"
+    max="2"
+    step="0.1"
+  >
+
+  <label for="speechVoice">
+    Voice
+  </label>
+
+  <select id="speechVoice">
+    <option value="">Default voice</option>
+  </select>
+
+  <p class="tts-help">
+    Select text to read only that text. Speed and voice apply when starting or restarting speech.
+  </p>
+</section>
+
+  <button id="reset">Reset to default</button>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>

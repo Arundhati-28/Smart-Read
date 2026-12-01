@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 18px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #ffffff;
+}
+
+header {
+  margin-bottom: 18px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+header p {
+  margin: 5px 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+section {
+  margin-bottom: 18px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+
+.setting-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+label span {
+  float: right;
+  font-weight: normal;
+}
+
+select,
+input[type="range"] {
+  width: 100%;
+}
+
+select {
+  padding: 7px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+}
+
+input[type="range"] {
+  accent-color: #5b5bd6;
+}
+
+button {
+  width: 100%;
+  padding: 9px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #eee;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toggle-row label {
+  margin: 8px 0;
+}
+
+
+.tts-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.tts-buttons button {
+  width: 100%;
+  padding: 8px;
+  font-size: 12px;
+}
+
+.tts-help {
+  margin: 9px 0 0;
+  color: #666;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.preset-help {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  opacity: 0.75;
+}
+

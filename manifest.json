@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "SmartRead",
+  "version": "1.0.0",
+  "description": "A dyslexia-friendly reading assistant for the web.",
+  "permissions": [
+  "storage"
+],
+"host_permissions": [
+  "https://api.dictionaryapi.dev/*",
+  "https://api.datamuse.com/*",
+  "https://en.wiktionary.org/*"
+],
+"background": {
+  "service_worker": "background.js"
+},
+  "action": {
+    "default_title": "SmartRead",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content/typography.js",
+        "content/themes.js",
+        "content/focus.js",
+        "content/ruler.js",
+        "content/bionic.js",
+        "content/tts.js",
+        "content/dictionary.js",
+        "content/main.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/fonts/*"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ]
+}
