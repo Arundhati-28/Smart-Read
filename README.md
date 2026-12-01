@@ -44,7 +44,7 @@ SmartRead can be loaded locally in Chrome for development and testing.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode**.
 4. Select **Load unpacked**.
-5. Choose the folder that contains `manifest.json` (the `SmartRead 3` folder, not its parent ZIP folder).
+5. Choose the folder that contains `manifest.json` (the `SmartRead` folder, not its parent ZIP folder).
 6. Pin SmartRead to the toolbar if desired.
 7. Open an ordinary HTTP or HTTPS webpage and click the SmartRead toolbar icon to configure the reading options.
 
